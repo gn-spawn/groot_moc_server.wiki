@@ -14,3 +14,21 @@ Welcome to the groot_moc_server wiki!
   updated_at: "2017-07-03T15:41:08.423Z"
 }]
 ```
+##Tags
+```
+tags: [
+      {
+        id: 1,
+        name: "ポケモン",
+      },
+
+      {
+        id: 2,
+        name: "映画"
+      },
+      {
+        id: 3,
+        name: "スポーツ"
+      }
+    ]
+```
