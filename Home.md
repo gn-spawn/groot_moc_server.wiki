@@ -1,20 +1,27 @@
 Welcome to the groot_moc_server wiki!
 
 ## Users
+GET `/users`
+
 ```javascript
 [{
   id: "1",
   user_id: "8a32cbd6-0",
   user_name: "tehu0",
-  twitter_token: "tehutehuapple_key0",
-  twitter_token_secret: "tehutehuapple_secret0",
   twitter_icon_url: "https://pbs.twimg.com/media/C8Qy-EtVwAEZqq6.jpg",
   other_account_urls: null,
-  created_at: "2017-07-03T15:41:08.423Z",
-  updated_at: "2017-07-03T15:41:08.423Z"
+  like_tags: [{id: 1, name: "ポケモン"}],
+  hate_tags: [{id: 1, name: "テラスハウス"}],
 }]
 ```
-##Tags
+GET `/users/1` で個別のユーザー
+
+エンドポイントまだ
+- 
+
+## Tags
+`/tags`
+
 ```javascript
 tags: [
       {
@@ -32,3 +39,5 @@ tags: [
       }
     ]
 ```
+
+自分のユーザの好きな
