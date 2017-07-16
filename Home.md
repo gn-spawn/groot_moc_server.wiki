@@ -1,7 +1,7 @@
 Welcome to the groot_moc_server wiki!
 
 ## Users
-```
+```javascript
 [{
   id: "1",
   user_id: "8a32cbd6-0",
@@ -15,7 +15,7 @@ Welcome to the groot_moc_server wiki!
 }]
 ```
 ##Tags
-```
+```javascript
 tags: [
       {
         id: 1,
